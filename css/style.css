@@ -1,0 +1,545 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    color: #000;
+    line-height: 1.6;
+    background-color: #fff;
+}
+
+/* Header */
+.header {
+    padding: 2rem 1.5rem;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+    color: #000;
+}
+
+.nav-list {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-list a {
+    text-decoration: none;
+    color: #000;
+    text-transform: uppercase;
+    font-size: 0.875rem;
+    letter-spacing: 0.05em;
+}
+
+.nav-list a:hover {
+    text-decoration: underline;
+}
+
+.chat-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem;
+    color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Hero Section */
+.hero {
+    background-image: url('../images/hero-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 4rem 1.5rem;
+}
+
+.hero-title {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(3rem, 8vw, 6rem);
+    font-weight: normal;
+    margin-bottom: 1rem;
+    color: #000;
+}
+
+.hero-subtitle {
+    font-size: clamp(1rem, 2vw, 1.5rem);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #000;
+}
+
+/* Banner Images */
+.banner-image {
+    width: 100%;
+    overflow: hidden;
+}
+
+.banner-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Biography Section */
+.biography {
+    padding: 4rem 1.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.biography-content {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 4rem;
+    margin-bottom: 3rem;
+}
+
+.biography-left h2 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+}
+
+.skills-list {
+    list-style: none;
+}
+
+.skills-list li {
+    padding: 0.5rem 0;
+    padding-left: 1.5rem;
+    position: relative;
+}
+
+.skills-list li::before {
+    content: "-";
+    position: absolute;
+    left: 0;
+}
+
+.biography-right {
+    position: relative;
+}
+
+.section-label {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    position: absolute;
+    left: -3rem;
+    top: 0;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.875rem;
+    letter-spacing: 0.1em;
+}
+
+.quote {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(1.5rem, 3vw, 2.5rem);
+    line-height: 1.4;
+    margin: 2rem 0;
+}
+
+.quote cite {
+    display: block;
+    font-size: clamp(1.25rem, 2.5vw, 2rem);
+    margin-top: 1rem;
+    font-style: normal;
+}
+
+/* Designers Section */
+.designers {
+    padding: 4rem 1.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 3rem;
+    text-transform: uppercase;
+}
+
+.designers-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.designer-card img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+    margin-bottom: 1rem;
+}
+
+.designer-card h3 {
+    font-size: 1rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+}
+
+.designer-from,
+.designer-skills {
+    font-size: 0.875rem;
+    margin-bottom: 0.25rem;
+}
+
+/* Testimonials Section */
+.testimonials {
+    padding: 4rem 1.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.testimonials-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+}
+
+.testimonials-left {
+    position: relative;
+}
+
+.testimonial-quote {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(1.25rem, 2.5vw, 2rem);
+    line-height: 1.4;
+    margin-top: 3rem;
+}
+
+.testimonials-links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.testimonials-links li {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.testimonials-links img {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+}
+
+.testimonials-links a {
+    color: #000;
+    text-decoration: none;
+    font-size: 0.875rem;
+}
+
+.testimonials-links a:hover {
+    text-decoration: underline;
+}
+
+/* Strengths Section */
+.strengths {
+    padding: 4rem 1.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.strengths-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+}
+
+.strengths-heading {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(2rem, 4vw, 4rem);
+    font-weight: normal;
+    margin-bottom: 2rem;
+}
+
+.strengths-list {
+    list-style: none;
+}
+
+.strengths-list li {
+    padding: 0.75rem 0;
+    padding-left: 1.5rem;
+    position: relative;
+}
+
+.strengths-list li::before {
+    content: "-";
+    position: absolute;
+    left: 0;
+}
+
+.strengths-right {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.strengths-right img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+}
+
+/* Footer */
+.footer {
+    background-color: #000;
+    color: #fff;
+    padding: 3rem 1.5rem;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.footer-left {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.footer-left a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.footer-left a:hover {
+    text-decoration: underline;
+}
+
+.footer-left p {
+    margin-top: 1rem;
+    font-size: 0.875rem;
+}
+
+.footer-right {
+    font-size: 0.875rem;
+}
+
+.footer-right strong {
+    font-weight: bold;
+}
+
+/* Dialog (Chat/Contact Form) */
+.chat-dialog {
+    border: none;
+    border-radius: 8px;
+    padding: 0;
+    max-width: 500px;
+    width: 90%;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.chat-dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.contact-form {
+    padding: 2rem;
+    background: #fff;
+}
+
+.contact-form h2 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.contact-form > p {
+    margin-bottom: 2rem;
+    color: #666;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-family: inherit;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.form-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: flex-end;
+}
+
+.btn-cancel,
+.btn-send {
+    padding: 0.75rem 1.5rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.btn-cancel {
+    background: #fff;
+    color: #000;
+}
+
+.btn-send {
+    background: #000;
+    color: #fff;
+    border-color: #000;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.btn-send span {
+    font-size: 1.25rem;
+}
+
+.btn-cancel:hover {
+    background: #f5f5f5;
+}
+
+.btn-send:hover {
+    background: #333;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .nav-list {
+        gap: 1rem;
+        font-size: 0.75rem;
+    }
+
+    .hero {
+        min-height: 40vh;
+    }
+
+    .biography-content,
+    .testimonials-content,
+    .strengths-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .section-label {
+        position: static;
+        writing-mode: horizontal-tb;
+        margin-bottom: 1rem;
+    }
+
+    .designers-list {
+        grid-template-columns: 1fr;
+    }
+
+    .strengths-right {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+
+    .quote,
+    .testimonial-quote {
+        font-size: 1.25rem;
+    }
+
+    .quote cite {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        padding: 1rem;
+    }
+
+    .nav {
+        flex-wrap: wrap;
+    }
+
+    .nav-list {
+        order: 3;
+        width: 100%;
+        margin-top: 1rem;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        padding: 2rem 1rem;
+    }
+
+    .biography,
+    .designers,
+    .testimonials,
+    .strengths {
+        padding: 2rem 1rem;
+    }
+
+    .contact-form {
+        padding: 1.5rem;
+    }
+
+    .form-actions {
+        flex-direction: column;
+    }
+
+    .btn-cancel,
+    .btn-send {
+        width: 100%;
+    }
+}
+
