@@ -62,7 +62,7 @@ body {
 
 /* Hero Section */
 .hero {
-    background-image: url('../images/hero-bg.jpg');
+    background-image: url('../images/interior-banner.jpg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -90,18 +90,6 @@ body {
     color: #000;
 }
 
-/* Banner Images */
-.banner-image {
-    width: 100%;
-    overflow: hidden;
-}
-
-.banner-image img {
-    width: 100%;
-    height: auto;
-    display: block;
-}
-
 /* Biography Section */
 .biography {
     padding: 4rem 1.5rem;
@@ -116,7 +104,7 @@ body {
     margin-bottom: 3rem;
 }
 
-.biography-left h2 {
+.biography-art-director h2 {
     font-size: 1.5rem;
     font-weight: bold;
     margin-bottom: 1.5rem;
@@ -138,8 +126,15 @@ body {
     left: 0;
 }
 
-.biography-right {
+.biography-quote {
     position: relative;
+}
+
+.biography-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-top: 3rem;
 }
 
 .section-label {
@@ -204,10 +199,26 @@ body {
     text-transform: uppercase;
 }
 
-.designer-from,
-.designer-skills {
+.designer-from {
     font-size: 0.875rem;
-    margin-bottom: 0.25rem;
+    margin-bottom: 0.5rem;
+}
+
+.designer-skills {
+    list-style: none;
+    font-size: 0.875rem;
+}
+
+.designer-skills li {
+    padding: 0.25rem 0;
+    padding-left: 1.5rem;
+    position: relative;
+}
+
+.designer-skills li::before {
+    content: "-";
+    position: absolute;
+    left: 0;
 }
 
 /* Testimonials Section */
@@ -223,7 +234,7 @@ body {
     gap: 4rem;
 }
 
-.testimonials-left {
+.testimonials-quote {
     position: relative;
 }
 
@@ -232,6 +243,11 @@ body {
     font-size: clamp(1.25rem, 2.5vw, 2rem);
     line-height: 1.4;
     margin-top: 3rem;
+}
+
+.testimonials-links-wrapper {
+    display: flex;
+    align-items: flex-start;
 }
 
 .testimonials-links {
@@ -278,6 +294,11 @@ body {
     gap: 4rem;
 }
 
+.strengths-list-wrapper {
+    display: flex;
+    flex-direction: column;
+}
+
 .strengths-heading {
     font-family: Georgia, 'Times New Roman', serif;
     font-size: clamp(2rem, 4vw, 4rem);
@@ -301,13 +322,13 @@ body {
     left: 0;
 }
 
-.strengths-right {
+.strengths-gallery {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 1rem;
 }
 
-.strengths-right img {
+.strengths-gallery img {
     width: 100%;
     height: auto;
     aspect-ratio: 1;
@@ -331,31 +352,31 @@ body {
     gap: 2rem;
 }
 
-.footer-left {
+.footer-contact {
     display: flex;
     flex-direction: column;
     gap: 0.5rem;
 }
 
-.footer-left a {
+.footer-contact a {
     color: #fff;
     text-decoration: none;
 }
 
-.footer-left a:hover {
+.footer-contact a:hover {
     text-decoration: underline;
 }
 
-.footer-left p {
+.footer-contact p {
     margin-top: 1rem;
     font-size: 0.875rem;
 }
 
-.footer-right {
+.footer-brand {
     font-size: 0.875rem;
 }
 
-.footer-right strong {
+.footer-brand strong {
     font-weight: bold;
 }
 
@@ -484,7 +505,7 @@ body {
         grid-template-columns: 1fr;
     }
 
-    .strengths-right {
+    .strengths-gallery {
         grid-template-columns: 1fr;
     }
 
